@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+pyserial
+streamlit
+scikit-learn
+pyyaml
+pandas
+matplotlib
+numpy

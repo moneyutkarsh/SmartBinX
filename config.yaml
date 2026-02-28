@@ -1,0 +1,23 @@
+# Smart Waste Segregation & Monitoring System Configuration
+
+hardware:
+  # Replace with actual COM port (e.g., 'COM3' or '/dev/ttyUSB0')
+  com_port: 'COM3'
+  baud_rate: 9600
+
+detection:
+  camera_index: 0
+  model_path: 'yolov8n.pt'
+  confidence_threshold: 0.3
+  cooldown_seconds: 2.0
+  csv_log_path: 'logs/detections.csv'
+  classes:
+    - plastic
+    - paper
+    - metal
+    - organic
+
+dashboard:
+  title: 'AI Smart Waste Segregation & Monitoring'
+  theme: 'dark'
+

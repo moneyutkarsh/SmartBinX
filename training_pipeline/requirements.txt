@@ -1,0 +1,6 @@
+split-folders
+ultralytics
+opencv-python
+matplotlib
+scikit-learn
+numpy
